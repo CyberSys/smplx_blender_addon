@@ -97,6 +97,8 @@ This add-on allows you to add [SMPL-X](https://smpl-x.is.tue.mpg.de) skinned mes
   + Add support for 300 beta shape model
 + 20230120:
   + Add option to use relaxed hand reference frame when adding animation from file
++ 20240418:
+  + Fix rainbow texture dark areas at vertices 4146 and 6553
 
 ## Contact
 + smplx-blender@tue.mpg.de
